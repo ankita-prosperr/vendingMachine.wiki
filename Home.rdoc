@@ -1,0 +1,30 @@
+<I> : Interface
+<C> : Class
+
+<I> User (name, email, password)
+       |- <C> Customer
+       |- <C> Admin
+
+<I> DataBase (create(), read(), update(), delete())
+           |- <C> MySql
+           |- ...others based on requirement
+
+<I> Items (capacity, price)
+        |- <C> Drinks (<C> Coke, <C> Pepsi, ...)
+        |- <C> Snacks (<C> Chips, <C> Biscuits, ...)
+
+<C> VendingMachine (totalAmnt, ...)
+
+<I> PaymentMethod
+                |- <C> UPI
+                |- <C> NetBanking
+                |- ...others
+
+<C> Drinks 
+<C> Customer 
+<C> Admin
+<C> UPI
+<C> NetBanking
+
+
+          
